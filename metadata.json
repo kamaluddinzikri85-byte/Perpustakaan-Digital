@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Administrasi Perpustakaan SDN Duri Pulo 04",
+  "description": "Sistem Informasi dan Administrasi Perpustakaan Digital Sekolah Dasar sesuai Standar Nasional Perpustakaan (Katalog DDC, Sirkulasi, Kartu Anggota, Label Buku, Buku Tamu, Inventaris, dan Laporan Akreditasi).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
